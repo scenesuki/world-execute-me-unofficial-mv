@@ -1,0 +1,24 @@
+# Local music and exports
+*.flac
+*.wav
+*.mp3
+*.aac
+*.ogg
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+/output/
+/work/
+
+# Python and local dependencies
+/.renderlib/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
