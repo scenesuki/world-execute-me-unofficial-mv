@@ -2,7 +2,7 @@
 
 [中文](#中文) · [English](#english) · [Mili — world.execute(me);](https://www.youtube.com/watch?v=ESx_hy1n7HA)
 
-![V4 · 从开场到片尾的九个关键画面 / Nine key frames from the V4 music video](docs/preview.jpg)
+![V4 · 从开场到片尾的25 个关键画面 / 25 key frames from the V4 music video](docs/preview.jpg)
 
 **Python + Skia** · 1920 × 1080 · 60 fps · 03:32.35
 
@@ -25,10 +25,10 @@
 
 ```powershell
 python -m pip install --target .renderlib -r requirements.txt
-python src/v4/make.py sheet 1.21 16.25 41.70 48.77 82.77 86.12 136.60 153.61 189.13 --width 640 --cols 3 --name preview
+python src/v4/make.py sheet 1.21 4.50 16.25 22.50 31.50 41.70 48.77 52.15 61.60 70.50 74.50 78.97 82.77 86.12 88.50 97.23 106.04 120.30 127.50 136.60 151.50 160.50 172.50 181.50 189.13 --width 384 --cols 5 --name preview
 ```
 
-打开 `work/v4/preview.jpg` 查看上图对应的九帧画面。将命令中的 `v4` 改为 `v1`、`v2` 或 `v3` 即可对比其他版本。
+打开 `work/v4/preview.jpg` 查看上图对应的 25 帧画面。将命令中的 `v4` 改为 `v1`、`v2` 或 `v3` 即可对比其他版本。
 
 ### 导出整片
 
@@ -62,10 +62,10 @@ Install Python 3.11 and FFmpeg (including FFprobe) on Windows. Open PowerShell i
 
 ```powershell
 python -m pip install --target .renderlib -r requirements.txt
-python src/v4/make.py sheet 1.21 16.25 41.70 48.77 82.77 86.12 136.60 153.61 189.13 --width 640 --cols 3 --name preview
+python src/v4/make.py sheet 1.21 4.50 16.25 22.50 31.50 41.70 48.77 52.15 61.60 70.50 74.50 78.97 82.77 86.12 88.50 97.23 106.04 120.30 127.50 136.60 151.50 160.50 172.50 181.50 189.13 --width 384 --cols 5 --name preview
 ```
 
-Open `work/v4/preview.jpg` to see the nine frames shown above. Replace `v4` with `v1`, `v2` or `v3` to compare versions.
+Open `work/v4/preview.jpg` to see the 25 frames shown above. Replace `v4` with `v1`, `v2` or `v3` to compare versions.
 
 ### Render the full video
 
