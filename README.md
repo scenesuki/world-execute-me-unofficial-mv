@@ -2,7 +2,7 @@
 
 [中文](#中文) · [English](#english) · [Mili — world.execute(me);](https://www.youtube.com/watch?v=ESx_hy1n7HA)
 
-![V4 · 圆周展开、侧脸与脉搏同步 / A circle unrolls, a profile turns, two pulses align](docs/preview.jpg)
+![V4 · 从开场到片尾的九个关键画面 / Nine key frames from the V4 music video](docs/preview.jpg)
 
 **Python + Skia** · 1920 × 1080 · 60 fps · 03:32.35
 
@@ -25,10 +25,10 @@
 
 ```powershell
 python -m pip install --target .renderlib -r requirements.txt
-python src/v4/make.py sheet 36.70 90.23 108.55 --width 480 --cols 3 --name preview
+python src/v4/make.py sheet 1.21 16.25 41.70 48.77 82.77 86.12 136.60 153.61 189.13 --width 640 --cols 3 --name preview
 ```
 
-打开 `work/v4/preview.jpg` 查看三个时刻。将命令中的 `v4` 改为 `v1`、`v2` 或 `v3` 即可对比其他版本。
+打开 `work/v4/preview.jpg` 查看上图对应的九帧画面。将命令中的 `v4` 改为 `v1`、`v2` 或 `v3` 即可对比其他版本。
 
 ### 导出整片
 
@@ -62,10 +62,10 @@ Install Python 3.11 and FFmpeg (including FFprobe) on Windows. Open PowerShell i
 
 ```powershell
 python -m pip install --target .renderlib -r requirements.txt
-python src/v4/make.py sheet 36.70 90.23 108.55 --width 480 --cols 3 --name preview
+python src/v4/make.py sheet 1.21 16.25 41.70 48.77 82.77 86.12 136.60 153.61 189.13 --width 640 --cols 3 --name preview
 ```
 
-Open `work/v4/preview.jpg` to see the three frames. Replace `v4` with `v1`, `v2` or `v3` to compare versions.
+Open `work/v4/preview.jpg` to see the nine frames shown above. Replace `v4` with `v1`, `v2` or `v3` to compare versions.
 
 ### Render the full video
 
