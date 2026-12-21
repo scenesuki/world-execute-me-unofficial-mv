@@ -19,7 +19,7 @@
 
 ### 快速开始
 
-**本仓库包含四版源码和一张预览图，不含音乐、成片或字体。** 请自行准备有权使用的完整原曲（212.35 秒），将 FLAC 文件命名为 `music.flac`，放在 `requirements.txt` 旁。请保留原曲开头的静音，以免画面错拍。
+**本仓库不含音乐、成片或字体。** 请自行准备有权使用的完整原曲（212.35 秒），将 FLAC 文件命名为 `music.flac`，放在 `requirements.txt` 旁。请保留原曲开头的静音，以免画面错拍。
 
 在 Windows 上安装 Python 3.11 和 FFmpeg（含 FFprobe），从项目根目录打开 PowerShell。脚本读取 Windows 系统字体，缺少字体时可调整 [字体映射](src/v4/drawing.py)。
 
@@ -29,6 +29,18 @@ python src/v4/make.py sheet 1.21 5.42 13.12 16.25 26.50 31.62 40.88 48.77 52.15 
 ```
 
 打开 `work/v4/preview.jpg` 查看上图对应的 25 帧画面。将命令中的 `v4` 改为 `v1`、`v2` 或 `v3` 即可对比其他版本。
+
+### 执行段 Demo 与最终封面
+
+宽屏 [JPG](docs/covers/touch.jpg) · [PNG](docs/covers/touch.png)　|　4:3 [JPG](docs/covers/touch-4x3.jpg) · [PNG](docs/covers/touch-4x3.png)
+
+[最终 Demo](src/v3/demo_stills.py) 将 V3 的十二次执行排成 24 张静帧字卡，使用 [demo_cards.py](src/v3/demo_cards.py) 排版。安装依赖和字体（Noto Serif SC、Times New Roman、Bodoni MT）后，无需原曲即可生成总览。
+
+```powershell
+python src/v3/demo_stills.py --sheet
+```
+
+总览保存在 `output/demos/execution-stills.jpg`。去掉 `--sheet` 可导出独立片段和带前后转场的版本。前者需要 `music.flac`，后者还需要 `output/v3/world.execute(me)-720p.mp4`。
 
 ### 导出整片
 
@@ -56,7 +68,7 @@ This repository contains the source code for four versions of an unofficial musi
 
 ### Quick start
 
-**This repository includes four versions of the source code and one preview image. Music, rendered videos and fonts are excluded.** Supply a FLAC copy of the full track (212.35 seconds) that you have permission to use. Save it as `music.flac` next to `requirements.txt`. Keep the original leading silence for accurate timing.
+**Music, rendered videos and fonts are excluded.** Supply a FLAC copy of the full track (212.35 seconds) that you have permission to use. Save it as `music.flac` next to `requirements.txt`. Keep the original leading silence for accurate timing.
 
 Install Python 3.11 and FFmpeg (including FFprobe) on Windows. Open PowerShell in the project root. The renderer uses Windows fonts. If needed, adjust the [font mapping](src/v4/drawing.py).
 
@@ -66,6 +78,18 @@ python src/v4/make.py sheet 1.21 5.42 13.12 16.25 26.50 31.62 40.88 48.77 52.15 
 ```
 
 Open `work/v4/preview.jpg` to see the 25 frames shown above. Replace `v4` with `v1`, `v2` or `v3` to compare versions.
+
+### Execution demo and final covers
+
+Widescreen [JPG](docs/covers/touch.jpg) · [PNG](docs/covers/touch.png)　|　4:3 [JPG](docs/covers/touch-4x3.jpg) · [PNG](docs/covers/touch-4x3.png)
+
+The [final demo](src/v3/demo_stills.py) pairs 24 static title cards with the twelve execution beats in V3. It uses [demo_cards.py](src/v3/demo_cards.py) for typography. With the dependencies and fonts (Noto Serif SC, Times New Roman and Bodoni MT) installed, you can generate a contact sheet without audio.
+
+```powershell
+python src/v3/demo_stills.py --sheet
+```
+
+Open `output/demos/execution-stills.jpg` to see the cards. Omit `--sheet` to render both clips. The standalone clip requires `music.flac`. The version with surrounding footage also requires `output/v3/world.execute(me)-720p.mp4`.
 
 ### Render the full video
 
