@@ -1,9 +1,22 @@
 # Mili - world.execute(me); ｜ 非官方 MV · Unofficial MV
 
-**[▶ 在 B 站观看完整 MV · Watch on Bilibili](https://www.bilibili.com/video/BV1PaC1zcEnh)**
-
-**封面下载 · Download covers**<br>
-宽屏 / Widescreen　[JPG](docs/covers/touch.jpg) · [PNG](docs/covers/touch.png)　｜　4:3　[JPG](docs/covers/touch-4x3.jpg) · [PNG](docs/covers/touch-4x3.png)
+<table>
+  <tr>
+    <td rowspan="2" align="center" valign="middle">
+      <a href="https://www.bilibili.com/video/BV1PaC1zcEnh"><img src="docs/covers/touch.jpg" width="240" alt="点击封面在 B 站观看完整 MV · Watch on Bilibili"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://www.bilibili.com/video/BV1PaC1zcEnh"><strong>▶ 在 B 站观看完整 MV · Watch on Bilibili</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <strong>封面下载 · Download covers</strong><br>
+      宽屏 / Widescreen　<a href="docs/covers/touch.jpg">JPG</a> · <a href="docs/covers/touch.png">PNG</a><br>
+      4:3　<a href="docs/covers/touch-4x3.jpg">JPG</a> · <a href="docs/covers/touch-4x3.png">PNG</a>
+    </td>
+  </tr>
+</table>
 
 [中文](#中文) · [English](#english) · [Mili — world.execute(me);](https://www.youtube.com/watch?v=ESx_hy1n7HA)
 
