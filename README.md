@@ -1,6 +1,9 @@
 # Mili - world.execute(me); ｜ 非官方 MV · Unofficial MV
 
-https://www.bilibili.com/video/BV1PaC1zcEnh
+**[▶ 在 B 站观看完整 MV · Watch on Bilibili](https://www.bilibili.com/video/BV1PaC1zcEnh)**
+
+**封面下载 · Download covers**<br>
+宽屏 / Widescreen　[JPG](docs/covers/touch.jpg) · [PNG](docs/covers/touch.png)　｜　4:3　[JPG](docs/covers/touch-4x3.jpg) · [PNG](docs/covers/touch-4x3.png)
 
 [中文](#中文) · [English](#english) · [Mili — world.execute(me);](https://www.youtube.com/watch?v=ESx_hy1n7HA)
 
@@ -32,9 +35,7 @@ python src/v4/make.py sheet 1.21 5.42 13.12 16.25 26.50 31.62 40.88 48.77 52.15 
 
 打开 `work/v4/preview.jpg` 查看上图对应的 25 帧画面。将命令中的 `v4` 改为 `v1`、`v2` 或 `v3` 即可对比其他版本。
 
-### 执行段 Demo 与最终封面
-
-宽屏 [JPG](docs/covers/touch.jpg) · [PNG](docs/covers/touch.png)　|　4:3 [JPG](docs/covers/touch-4x3.jpg) · [PNG](docs/covers/touch-4x3.png)
+### 执行段 Demo
 
 [最终 Demo](src/v3/demo_stills.py) 将 V3 的十二次执行排成 24 张静帧字卡，使用 [demo_cards.py](src/v3/demo_cards.py) 排版。安装依赖和字体（Noto Serif SC、Times New Roman、Bodoni MT）后，无需原曲即可生成总览。
 
@@ -81,9 +82,7 @@ python src/v4/make.py sheet 1.21 5.42 13.12 16.25 26.50 31.62 40.88 48.77 52.15 
 
 Open `work/v4/preview.jpg` to see the 25 frames shown above. Replace `v4` with `v1`, `v2` or `v3` to compare versions.
 
-### Execution demo and final covers
-
-Widescreen [JPG](docs/covers/touch.jpg) · [PNG](docs/covers/touch.png)　|　4:3 [JPG](docs/covers/touch-4x3.jpg) · [PNG](docs/covers/touch-4x3.png)
+### Execution demo
 
 The [final demo](src/v3/demo_stills.py) pairs 24 static title cards with the twelve execution beats in V3. It uses [demo_cards.py](src/v3/demo_cards.py) for typography. With the dependencies and fonts (Noto Serif SC, Times New Roman and Bodoni MT) installed, you can generate a contact sheet without audio.
 
